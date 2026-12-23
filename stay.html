@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>숙박업 샤오홍슈 마케팅 · 중국인 숙박 수요 잡기</title>
+  <meta name="description" content="호텔·모텔·호스텔 사장님을 위한 샤오홍슈 마케팅. 종로·명동·홍대·강남 주변 관광지를 소개하며 숙소를 자연스럽게 노출해 중국인 숙박 수요를 만듭니다." />
+  <meta name="theme-color" content="#ff2442" />
+  <meta property="og:title" content="대실만 기다리실 건가요? 중국인 숙박 수요가 밀려오고 있습니다" />
+  <meta property="og:description" content="종로·명동·홍대·강남 숙소를 중국인 여행 동선 안에 넣는 샤오홍슈 마케팅" />
+  <meta property="og:image" content="img/hero-4.webp" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff2442'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='900'%3E红%3C/text%3E%3C/svg%3E" />
+  <link rel="preload" href="img/hero-4-sm.webp" as="image" imagesrcset="img/hero-4-sm.webp 800w, img/hero-4.webp 1600w" imagesizes="100vw" fetchpriority="high" />
+  <link rel="preload" href="fonts/pretendard-subset.woff2" as="font" type="font/woff2" crossorigin />
+</head>
+<body class="stay">
+
+  <div class="progress" id="progress"></div>
+
+  <!-- 상단 내비 -->
+  <header class="nav" id="nav">
+    <a href="./" class="nav__logo"><i>红</i><span>RED NOTE<br /><small>숙박업 마케팅</small></span></a>
+    <nav class="nav__links" aria-label="섹션 바로가기">
+      <a href="#demand">수요</a>
+      <a href="#area">4대 상권</a>
+      <a href="#how">노출 방식</a>
+      <a href="#vs">대실 vs 숙박</a>
+      <a href="#type">업종별 전략</a>
+      <a href="#step">진행</a>
+      <a href="#faq">FAQ</a>
+      <a href="./" class="nav__stay nav__stay--back">← 메인</a>
+    </nav>
+    <a href="#apply" class="btn btn--red btn--sm">무료 객실 진단</a>
+    <button class="nav__burger" id="burger" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span></button>
+  </header>
+  <div class="mmenu" id="mmenu">
+    <a href="#demand">중국인 숙박 수요</a><a href="#area">4대 상권</a><a href="#how">노출 방식</a><a href="#vs">대실 vs 숙박</a>
+    <a href="#type">업종별 전략</a><a href="#step">진행 순서</a><a href="#faq">FAQ</a><a href="#apply">무료 객실 진단</a>
+    <a href="./" class="mmenu__stay">← 메인 페이지</a>
+  </div>
+
+  <main id="top">
+    <!-- ───────── HERO ───────── -->
+    <section class="hero shero" id="hero">
+      <div class="hero__media">
+        <img class="shero__img" src="img/hero-4.webp" srcset="img/hero-4-sm.webp 800w, img/hero-4.webp 1600w" sizes="100vw" alt="" fetchpriority="high" decoding="async" />
+      </div>
+      <div class="hero__shade shero__shade"></div>
+
+      <div class="hero__inner shero__inner">
+        <div class="shero__txt">
+          <p class="eyebrow hero__eyebrow"><span class="live"></span>호텔 · 모텔 · 호스텔 사장님께</p>
+          <h1 class="hero__title shero__title">
+            <span class="line"><span>대실만 기다리실 건가요?</span></span>
+            <span class="line"><span><em>중국인 숙박 수요</em>가</span></span>
+            <span class="line"><span>밀려오고 있습니다</span></span>
+          </h1>
+          <p class="hero__lead">중국 여행객은 출국 전에 <b>샤오홍슈(小红书)</b>로 관광지 동선을 짜고, 그 동선 위에서 숙소를 고릅니다. 종로·명동·홍대·강남의 관광지 후기 속에 우리 숙소가 함께 보이면, 예약은 자연스럽게 따라옵니다.</p>
+          <div class="hero__ctas">
+            <a class="btn btn--red" href="#apply"><span>무료 객실 진단 신청</span><i>→</i></a>
+            <a class="btn btn--ghost" href="#vs"><span>대실 vs 중국인 숙박</span></a>
+          </div>
+        </div>
+
+        <!-- 서울 4대 상권 지도 -->
+        <div class="smap" aria-label="중국인 숙박 수요가 많은 서울 4대 상권">
+          <svg class="smap__svg" viewBox="0 0 400 360" aria-hidden="true">
+            <defs>
+              <linearGradient id="riv" x1="0" x2="1"><stop offset="0" stop-color="#ff2442" stop-opacity=".15" /><stop offset=".5" stop-color="#ff2442" stop-opacity=".45" /><stop offset="1" stop-color="#ff2442" stop-opacity=".15" /></linearGradient>
+            </defs>
+            <g class="smap__grid"><path d="M0 60H400M0 120H400M0 180H400M0 240H400M0 300H400M60 0V360M120 0V360M180 0V360M240 0V360M300 0V360M360 0V360" /></g>
+            <path class="smap__river" d="M-10 196 C 60 186, 100 226, 160 220 S 250 186, 300 206 S 370 236, 410 222" />
+            <text class="smap__rlabel" x="300" y="246">汉江 · 한강</text>
+            <path class="smap__route" d="M92 146 L 196 104 L 214 152 L 300 262" />
+          </svg>
+          <a class="pin" href="#area-hongdae" style="--x:23%;--y:40.5%;--d:0s"><i></i><b>홍대<small>弘大</small></b></a>
+          <a class="pin" href="#area-jongno" style="--x:49%;--y:29%;--d:.4s"><i></i><b>종로<small>钟路</small></b></a>
+          <a class="pin" href="#area-myeongdong" style="--x:53.5%;--y:42%;--d:.8s"><i></i><b>명동<small>明洞</small></b></a>
+          <a class="pin" href="#area-gangnam" style="--x:75%;--y:72.5%;--d:1.2s"><i></i><b>강남<small>江南</small></b></a>
+          <span class="bub" style="--x:4%;--y:6%;--d:.6s">#弘大住宿推荐 <u>♡ 1.2万</u></span>
+          <span class="bub" style="--x:46%;--y:2%;--d:1.6s">#景福宫附近酒店 <u>♡ 8千</u></span>
+          <span class="bub" style="--x:6%;--y:84%;--d:2.6s">#明洞酒店攻略 <u>♡ 2.4万</u></span>
+          <span class="bub" style="--x:52%;--y:90%;--d:3.6s">#江南住哪里 <u>♡ 9千</u></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── MARQUEE ───────── -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>首尔住宿推荐</span><i>✦</i><span>明洞酒店</span><i>✦</i><span>弘大民宿</span><i>✦</i><span>江南住哪里</span><i>✦</i><span>钟路韩屋</span><i>✦</i><span>交通方便</span><i>✦</i><span>性价比</span><i>✦</i>
+        <span>首尔住宿推荐</span><i>✦</i><span>明洞酒店</span><i>✦</i><span>弘大民宿</span><i>✦</i><span>江南住哪里</span><i>✦</i><span>钟路韩屋</span><i>✦</i><span>交通方便</span><i>✦</i><span>性价比</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ───────── FIGURES ───────── -->
+    <section class="figs">
+      <div class="wrap figs__grid">
+        <div class="fig fig--hot reveal"><strong><span>약 </span><b class="count" data-to="616">0</b><span>만 명</span></strong><p>2025년 방한 중국인 (역대 최다였던 2019년 수준 회복)</p></div>
+        <div class="fig reveal"><strong><b class="count" data-to="1">0</b><span>위</span></strong><p>방한 외래객 국적 순위 · 중국</p></div>
+        <div class="fig reveal"><strong><b class="count" data-to="15">0</b><span>일</span></strong><p>중국 단체관광객 무비자 체류 가능 기간</p></div>
+        <div class="fig reveal"><strong><span>약 </span><b class="count" data-to="3">0</b><span>억 명</span></strong><p>샤오홍슈 월간 활성 이용자</p></div>
+      </div>
+      <p class="wrap src">출처: 한국관광공사 한국관광통계 및 언론 보도(2025년 수치는 잠정), 법무부 중국 단체관광객 무비자 입국 시행 발표, 샤오홍슈 공개 발표. 수치는 근사치입니다.</p>
+    </section>
+
+    <!-- ───────── 01 DEMAND ───────── -->
+    <section class="sec sec--soft" id="demand">
+      <div class="wrap split">
+        <div>
+          <p class="kick reveal">01 — 중국인 숙박 수요</p>
+          <h2 class="h2 words">중국인 여행객이 <em>다시 서울로</em> 몰려옵니다</h2>
+          <p class="lead reveal">2025년 방한 중국인은 600만 명을 넘어 코로나 이전 수준을 되찾았습니다. 그중 상당수가 서울 도심에 묵습니다. 늘어난 손님만큼 ‘어디서 잘까’라는 검색도 함께 늘고 있습니다.</p>
+          <div class="callout reveal"><b>중국 단체관광객 무비자 입국</b>이 2025년 9월 시작된 뒤 연장되었습니다. 비자 부담이 줄면 짧게 자주 오는 여행이 늘고, 그만큼 숙박 예약도 잦아집니다.</div>
+        </div>
+        <div class="bars" id="bars">
+          <div class="bar"><b>2019년</b><div class="bar__track"><div class="bar__fill bar__fill--g" style="--w:97.7%"><span><b class="count" data-to="602">0</b>만 명</span></div></div></div>
+          <div class="bar"><b>2024년</b><div class="bar__track"><div class="bar__fill bar__fill--g" style="--w:74.7%"><span><b class="count" data-to="460">0</b>만 명</span></div></div></div>
+          <div class="bar"><b>2025년</b><div class="bar__track"><div class="bar__fill" style="--w:100%"><span><b class="count" data-to="616">0</b>만 명</span></div></div></div>
+          <p class="src">방한 중국인 입국자 수 · 출처: 한국관광공사 한국관광통계, 2025년은 언론 보도 기준 잠정치</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── 02 AREA ───────── -->
+    <section class="sec" id="area">
+      <div class="wrap">
+        <p class="kick reveal">02 — 4대 숙박 상권</p>
+        <h2 class="h2 words"><em>종로·명동·홍대·강남</em>, 중국인이 묵고 싶은 동네</h2>
+        <p class="lead reveal">중국 여행객은 ‘관광지에서 가까운가, 지하철역에서 가까운가’로 숙소를 고릅니다. 우리 숙소 주변 관광지가 곧 가장 강력한 광고 문구입니다.</p>
+        <div class="areas">
+          <article class="area reveal-card" id="area-jongno" style="--i:0">
+            <div class="area__img"><img src="img/v-4.webp" alt="" width="480" height="854" loading="lazy" decoding="async" /><span class="area__cn">钟路</span></div>
+            <div class="area__body">
+              <h3>종로 <small>고궁·한옥 감성</small></h3>
+              <ul class="spots"><li>경복궁</li><li>북촌한옥마을</li><li>인사동</li><li>광장시장</li><li>익선동</li></ul>
+              <p><b>이런 손님이 옵니다</b>한복을 입고 고궁 사진을 찍으려는 커플·모녀 여행객. 아침 일찍 궁에 가려고 근처에 묵습니다.</p>
+              <p class="area__kw">景福宫附近住宿 · 韩服体验 · 北村韩屋</p>
+            </div>
+          </article>
+          <article class="area reveal-card" id="area-myeongdong" style="--i:1">
+            <div class="area__img"><img src="img/v-5.webp" alt="" width="480" height="854" loading="lazy" decoding="async" /><span class="area__cn">明洞</span></div>
+            <div class="area__body">
+              <h3>명동 <small>쇼핑·첫 방문</small></h3>
+              <ul class="spots"><li>명동 쇼핑거리</li><li>명동 야시장</li><li>남산서울타워</li><li>남대문시장</li><li>청계천</li></ul>
+              <p><b>이런 손님이 옵니다</b>한국이 처음인 여행객과 쇼핑 목적 여행객. 짐이 많아 ‘숙소에 짐 두고 다시 나가기’ 좋은 곳을 찾습니다.</p>
+              <p class="area__kw">明洞酒店推荐 · 免税店 · 首尔第一次去</p>
+            </div>
+          </article>
+          <article class="area reveal-card" id="area-hongdae" style="--i:2">
+            <div class="area__img"><img src="img/v-6.webp" alt="" width="480" height="854" loading="lazy" decoding="async" /><span class="area__cn">弘大</span></div>
+            <div class="area__body">
+              <h3>홍대 <small>젊음·공항 직행</small></h3>
+              <ul class="spots"><li>홍대 거리</li><li>연남동</li><li>경의선숲길</li><li>망원시장</li><li>버스킹 거리</li></ul>
+              <p><b>이런 손님이 옵니다</b>혼자 또는 친구와 온 20대 자유여행객. 공항철도로 바로 오고, 밤늦게까지 놀다 들어올 가성비 숙소를 찾습니다.</p>
+              <p class="area__kw">弘大住宿攻略 · 机场铁路 · 延南洞咖啡</p>
+            </div>
+          </article>
+          <article class="area reveal-card" id="area-gangnam" style="--i:3">
+            <div class="area__img"><img src="img/v-7.webp" alt="" width="480" height="854" loading="lazy" decoding="async" /><span class="area__cn">江南</span></div>
+            <div class="area__body">
+              <h3>강남 <small>뷰티·의료관광</small></h3>
+              <ul class="spots"><li>코엑스 별마당도서관</li><li>가로수길</li><li>압구정 로데오</li><li>봉은사</li><li>피부과·성형 클리닉</li></ul>
+              <p><b>이런 손님이 옵니다</b>피부·성형 시술을 받으러 오는 뷰티 여행객. 시술 후 회복 기간까지 한 곳에 오래 머뭅니다.</p>
+              <p class="area__kw">江南住哪里 · 韩国医美 · 狎鸥亭</p>
+            </div>
+          </article>
+        </div>
+        <p class="src">관광지와 고객 유형은 상권별 대표 예시입니다. 실제 진행 시 숙소 위치에 맞춰 도보권 관광지를 다시 조사합니다.</p>
+      </div>
+    </section>
+
+    <!-- ───────── 03 HOW ───────── -->
+    <section class="sec sec--soft" id="how">
+      <div class="wrap how">
+        <div>
+          <p class="kick reveal">03 — 노출 방식</p>
+          <h2 class="h2 words">관광지를 소개하면 <em>숙소가 따라옵니다</em></h2>
+          <p class="lead reveal">“우리 호텔 좋아요” 광고는 넘겨집니다. 대신 중국인 인플루언서가 숙소에 묵으며 주변 관광지를 하루 코스로 소개하고, 그 동선의 출발점과 도착점으로 숙소를 보여줍니다.</p>
+          <ol class="flow">
+            <li style="--i:0"><span>1</span><div><h3>관광지가 주인공</h3><p>‘경복궁 한복 코스’, ‘명동 야시장 먹방’처럼 중국인이 실제로 검색하는 관광 노트를 만듭니다.</p></div></li>
+            <li style="--i:1"><span>2</span><div><h3>숙소는 동선 속에</h3><p>“걸어서 5분”, “지하철역 바로 앞”, “짐 맡기고 다시 나가기 편함”처럼 여행 정보로 숙소가 등장합니다.</p></div></li>
+            <li style="--i:2"><span>3</span><div><h3>저장하고 검색합니다</h3><p>여행 일정을 짜며 노트를 저장(收藏)하고, ‘명동 숙소’로 검색할 때 다시 우리 숙소를 만납니다.</p></div></li>
+            <li style="--i:3"><span>4</span><div><h3>예약으로 이어집니다</h3><p>댓글의 ‘이 숙소 어디예요?’에 숙소명과 예약 방법을 안내해 문의를 예약으로 연결합니다.</p></div></li>
+          </ol>
+        </div>
+
+        <figure class="note reveal">
+          <div class="phone">
+            <div class="phone__notch"></div>
+            <img class="phone__img" src="img/v-9.webp" alt="" width="480" height="854" loading="lazy" decoding="async" />
+            <div class="phone__ui">
+              <div class="phone__top"><span>关注</span><b>发现</b><span>附近</span></div>
+              <div class="phone__side"><span>♡<small>1.8万</small></span><span>☆<small>9,412</small></span><span>💬<small>736</small></span></div>
+              <div class="phone__cap"><b>@小鹿去首尔</b><p>明洞一日攻略｜吃喝逛住全搞定</p></div>
+            </div>
+            <div class="phone__float" aria-hidden="true"><i>❤</i><i>❤</i><i>⭐</i><i>❤</i><i>❤</i></div>
+          </div>
+          <figcaption class="note__txt">
+            <p class="cn">逛完明洞夜市，走路3分钟就回到酒店 🏨 房间干净，地铁站就在楼下，行李多也不怕！</p>
+            <p class="kr">명동 야시장 구경 끝나고 걸어서 3분이면 숙소 도착. 방 깨끗하고 지하철역이 바로 아래라 짐 많아도 걱정 없어요!</p>
+            <div class="note__cmt"><p class="cn">求酒店名字！下个月去首尔 🙏</p><p class="kr">숙소 이름 알려주세요! 다음 달에 서울 가요</p></div>
+          </figcaption>
+        </figure>
+      </div>
+      <p class="wrap src">이해를 돕기 위해 구성한 예시 노트이며, 계정명과 수치는 예시입니다.</p>
+    </section>
+
+    <!-- ───────── 04 VS ───────── -->
+    <section class="sec risk" id="vs">
+      <div class="wrap">
+        <p class="kick kick--hot reveal">04 — 선택의 문제</p>
+        <p class="scrub">국내 대실 수요만 노릴 것인가, 밀려드는 중국인 숙박 수요를 노릴 것인가?</p>
+        <div class="vs">
+          <div class="vs__col vs__col--a">
+            <p class="vs__tag">지금처럼</p>
+            <h3>국내 대실만</h3>
+            <ul>
+              <li><b>객실 가동</b>낮 몇 시간 회전, 밤과 평일엔 빈 방이 남기 쉽습니다</li>
+              <li><b>경쟁</b>같은 동네 숙소가 같은 앱에서 가격으로 경쟁합니다</li>
+              <li><b>광고비</b>상위 노출을 위해 앱 광고·할인을 계속 늘려야 합니다</li>
+              <li><b>운영 부담</b>짧은 회전마다 청소·세탁이 반복됩니다</li>
+              <li><b>성장성</b>국내 수요 안에서 손님을 나눠 갖습니다</li>
+            </ul>
+          </div>
+          <div class="vs__mid" aria-hidden="true"><span>VS</span></div>
+          <div class="vs__col vs__col--b">
+            <p class="vs__tag">이제부터</p>
+            <h3>중국인 숙박까지</h3>
+            <ul>
+              <li><b>객실 가동</b>여러 날 연박하는 손님으로 밤과 평일 공실을 채웁니다</li>
+              <li><b>경쟁</b>샤오홍슈에 숙소 정보를 쌓은 곳이 아직 많지 않습니다</li>
+              <li><b>광고비</b>한 번 올린 노트가 검색에 남아 수개월간 손님을 데려옵니다</li>
+              <li><b>운영 부담</b>연박 손님은 체크인·청소 횟수가 상대적으로 적습니다</li>
+              <li><b>성장성</b>매년 늘어나는 중국인 방한 수요를 그대로 받습니다</li>
+            </ul>
+          </div>
+        </div>
+        <p class="vs__note reveal">대실을 그만두자는 이야기가 아닙니다. <b>낮에는 대실, 밤과 평일은 중국인 숙박</b>으로 비어 있던 객실을 채우는 것입니다.</p>
+      </div>
+    </section>
+
+    <!-- ───────── 05 TYPE ───────── -->
+    <section class="sec" id="type">
+      <div class="wrap">
+        <p class="kick reveal">05 — 업종별 전략</p>
+        <h2 class="h2 words">호텔·모텔·호스텔, <em>보여줄 장면</em>이 다릅니다</h2>
+        <div class="why">
+          <article class="tilt reveal-card" style="--i:0">
+            <span class="why__no">H</span>
+            <strong>호텔</strong>
+            <h3>뷰·조식·위치로 ‘인생샷’을</h3>
+            <p>창밖 남산타워 뷰, 조식, 루프탑을 관광 코스 사진과 함께 보여줍니다. 가족·커플 자유여행객의 ‘믿고 가는 숙소’가 됩니다.</p>
+          </article>
+          <article class="tilt reveal-card" style="--i:1">
+            <span class="why__no">M</span>
+            <strong>모텔</strong>
+            <h3>‘가성비 부티크’로 다시 소개</h3>
+            <p>넓은 객실, 욕조, 스타일러, 깔끔한 리모델링. 중국 여행객에게는 ‘저렴한데 넓고 깨끗한 한국 숙소’라는 강점이 됩니다.</p>
+          </article>
+          <article class="tilt reveal-card" style="--i:2">
+            <span class="why__no">G</span>
+            <strong>호스텔</strong>
+            <h3>여행 친구를 만나는 곳</h3>
+            <p>공용 라운지, 여행 정보, 공항철도 접근성. 혼자 온 20대가 ‘여기 묵으면 서울이 쉬워진다’고 느끼게 만듭니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── 06 STEP ───────── -->
+    <section class="sec sec--soft" id="step">
+      <div class="wrap">
+        <p class="kick reveal">06 — 진행 순서</p>
+        <h2 class="h2 words">객실 진단부터 <em>예약 연결</em>까지</h2>
+        <ol class="apsteps">
+          <li class="reveal-card" style="--i:0"><span>1</span><h3>객실·상권 진단</h3><p>숙소 강점과 도보권 관광지, 샤오홍슈에서 경쟁 숙소가 어떻게 보이는지 조사합니다.</p></li>
+          <li class="reveal-card" style="--i:1"><span>2</span><h3>관광 동선 설계</h3><p>숙소를 출발점으로 하는 하루 코스와 중국인이 검색하는 키워드를 정합니다.</p></li>
+          <li class="reveal-card" style="--i:2"><span>3</span><h3>숙박 체험 촬영</h3><p>중국인 인플루언서가 직접 묵으며 객실과 주변 관광지를 함께 촬영합니다.</p></li>
+          <li class="reveal-card" style="--i:3"><span>4</span><h3>노트 업로드</h3><p>여러 계정에 관광 노트를 올리고 댓글 문의에 숙소 정보와 예약 방법을 안내합니다.</p></li>
+          <li class="reveal-card last" style="--i:4"><span>5</span><h3>월간 리포트</h3><p>조회·저장·문의 데이터를 보고 다음 달 촬영할 관광 코스를 다시 고릅니다.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ───────── 07 FAQ ───────── -->
+    <section class="sec" id="faq">
+      <div class="wrap faq">
+        <div><p class="kick reveal">07 — 자주 묻는 질문</p><h2 class="h2 words">사장님들이 <em>많이 물어보십니다</em></h2></div>
+        <div>
+          <details class="qa reveal"><summary>중국어를 못하는데 손님을 받을 수 있을까요?<i></i></summary><div class="qa__a"><p>체크인 안내문, 자주 묻는 질문, 주변 관광 안내를 중국어로 만들어 드립니다. 대부분의 응대는 번역 앱과 안내문으로 충분하고, 예약 전 문의는 노트 댓글에서 저희가 먼저 안내합니다.</p></div></details>
+          <details class="qa reveal"><summary>대실 운영을 하면서 같이 할 수 있나요?<i></i></summary><div class="qa__a"><p>가능합니다. 낮 시간 대실은 그대로 두고, 밤과 평일에 비는 객실을 중국인 숙박으로 채우는 방식을 권합니다. 객실 수와 운영 시간에 맞춰 판매할 객실을 정합니다.</p></div></details>
+          <details class="qa reveal"><summary>중국 손님은 어디서 예약하나요?<i></i></summary><div class="qa__a"><p>중국인이 많이 쓰는 해외 숙박 예약 앱과 기존에 쓰시는 예약 채널 중 숙소에 맞는 곳을 함께 정합니다. 노트와 댓글에서는 그 채널의 숙소명을 그대로 안내해 바로 찾을 수 있게 합니다.</p></div></details>
+          <details class="qa reveal"><summary>작은 모텔이나 게스트하우스도 효과가 있나요?<i></i></summary><div class="qa__a"><p>오히려 효과가 잘 보입니다. 중국 자유여행객은 호텔 브랜드보다 ‘위치·청결·가성비’ 후기를 더 믿기 때문에, 관광지와 가까운 깔끔한 소형 숙소가 노트에서 좋은 반응을 얻습니다.</p></div></details>
+          <details class="qa reveal"><summary>효과는 언제부터 보이나요?<i></i></summary><div class="qa__a"><p>첫 달 안에 인플루언서 숙박 촬영과 노트 업로드가 진행됩니다. 노트는 검색에 쌓이며 효과가 커지기 때문에, 최소 3개월 단위로 진행하며 월간 리포트로 문의·예약 흐름을 확인하시길 권합니다.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── END ───────── -->
+    <section class="end" id="apply">
+      <img class="end__img" src="img/hero-1.webp" srcset="img/hero-1-sm.webp 800w, img/hero-1.webp 1600w" sizes="100vw" alt="" loading="lazy" decoding="async" aria-hidden="true" />
+      <div class="end__shade"></div>
+      <div class="wrap end__inner">
+        <p class="eyebrow"><span class="live"></span>오늘 밤 빈 방은 내일 팔 수 없습니다</p>
+        <h2 class="end__title words">빈 방을 <em>중국 손님</em>으로 채우세요</h2>
+        <p class="lead">무료 객실 진단에서 우리 숙소 주변 관광지, 샤오홍슈 속 경쟁 숙소 노출 현황, 먼저 공략할 키워드를 함께 확인해 드립니다. 진단 비용이나 계약 의무는 없습니다.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--white" id="contactBtn" href="./#apply"><span>무료 객실 진단 신청</span><i>→</i></a>
+          <a class="btn btn--ghost" href="./#package"><span>패키지 보기</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__in">
+      <span><b>RED NOTE</b> · 숙박업 샤오홍슈(小红书) 마케팅 · 2026</span>
+      <span>시장 수치는 공개 자료·언론 보도 기준 근사치이며, 노트 화면과 고객 유형은 예시입니다.</span>
+      <span>배경 이미지: <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a> (Pexels License)</span>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/stay.js"></script>
+</body>
+</html>

@@ -2,6 +2,10 @@
 
 중국 고객 대상 샤오홍슈(小红书) 인플루언서 마케팅 랜딩 페이지입니다. 크리에이터 이미지가 흐르는 배경과 CSS 모션으로 구성했고, 속도를 위해 영상과 애니메이션 라이브러리를 쓰지 않습니다.
 
+## 페이지
+- `index.html`: 메인 (브랜드·매장 대상 샤오홍슈 마케팅)
+- `stay.html`: 호텔·모텔·호스텔 사장님 대상 페이지 (중국인 숙박 수요, 4대 상권, 대실 vs 숙박). 메인 메뉴의 ‘숙박업 사장님’에서 연결
+
 ## 기술 스택
 - **Vite 7**: 정적 빌드, `base: './'`라서 어느 저장소 이름으로 배포해도 동작
 - 모션: 순수 CSS 애니메이션/트랜지션 + IntersectionObserver (외부 라이브러리 없음, JS 약 16KB)
@@ -23,6 +27,8 @@ npm run preview  # 빌드 결과 확인
 ## 수정 포인트
 - 문의 링크: `src/data.js`의 `CONTACT_URL` (카카오 채널, 구글폼, mailto 등)
 - 패키지, FAQ, 서비스, 사례 문구: `src/data.js`
+- 숙박업 페이지 문구: `stay.html`에 직접 작성 (스타일은 `src/stay.css`, 공통 스크립트는 `src/common.js`)
+- 새 페이지를 추가하면 `vite.config.js`의 `rollupOptions.input`에도 등록
 - 이미지: `public/img/` (hero-*.webp 1600px + hero-*-sm.webp 800px, v-*.webp 480×854). 같은 파일명으로 교체하면 됩니다.
   - 권장 변환: `ffmpeg -i in.jpg -vf scale=1600:-2 -c:v libwebp -quality 70 hero-1.webp`
 

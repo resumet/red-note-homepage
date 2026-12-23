@@ -427,6 +427,12 @@ em { font-style: normal; }
 @keyframes floatUp { 0% { transform: translate3d(0, 0, 0) scale(.5); opacity: 0; } 15% { opacity: 1; } 100% { transform: translate3d(-14px, -220px, 0) scale(1.4); opacity: 0; } }
 .wcard img, .jcard__vid img, .fnote img, .phone__img { background: #2a1d20; }
 
+/* 메뉴의 숙박업 링크 (양쪽 페이지 공통) */
+.nav__links a.nav__stay { opacity: 1; background: var(--red); color: #fff; margin-left: 6px; }
+.nav__links a.nav__stay:hover { background: #fff; color: var(--red-d); }
+.nav__links a.nav__stay--back { background: rgba(255, 255, 255, .14); }
+.mmenu a.mmenu__stay { margin-top: 18px; align-self: flex-start; background: #fff; color: var(--red-d); font-size: clamp(18px, 5vw, 24px); padding: 10px 22px; border-radius: 999px; }
+
 /* ───────── 반응형 ───────── */
 @media (max-width: 1100px) {
   .nav__links { display: none; }
