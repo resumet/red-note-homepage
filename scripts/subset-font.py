@@ -1,6 +1,6 @@
 """페이지에 쓰인 글자만 담은 Pretendard 서브셋 폰트를 다시 만듭니다.
 
-문구(index.html, stay.html, src/data.js)를 바꿔 새 한글 글자가 생기면 실행하세요.
+문구(index.html, stay.html, beauty.html, src/data.js)를 바꿔 새 한글 글자가 생기면 실행하세요.
     pip install fonttools brotli
     python scripts/subset-font.py
 """
@@ -15,7 +15,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC_URL = "https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/woff2/PretendardVariable.woff2"
 OUT = ROOT / "public" / "fonts" / "pretendard-subset.woff2"
 
-text = "".join((ROOT / f).read_text(encoding="utf-8") for f in ["index.html", "stay.html", "src/data.js", "src/main.js"])
+text = "".join((ROOT / f).read_text(encoding="utf-8") for f in ["index.html", "stay.html", "beauty.html", "src/data.js", "src/main.js"])
 chars = set(text) | set(string.printable) | set("0123456789,.%+→←·—–‘’“”…♡★☆")
 keep = "".join(sorted(c for c in chars if ord(c) >= 32))
 

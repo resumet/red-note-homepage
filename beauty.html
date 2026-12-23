@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>이미용 샤오홍슈 마케팅 · 중국인 K-뷰티 체험 고객 잡기</title>
+  <meta name="description" content="미용실·네일·패디큐어·1인 세신샵 사장님을 위한 샤오홍슈 마케팅. 중국인 여행객의 K-뷰티 체험 일정에 우리 샵을 넣습니다." />
+  <meta name="theme-color" content="#ff2442" />
+  <meta property="og:title" content="한국에 오면 꼭 받고 가는 K-뷰티 체험, 우리 샵이 될 수 있습니다" />
+  <meta property="og:description" content="미용실·네일·패디큐어·1인 세신샵을 중국인 여행 일정 안에 넣는 샤오홍슈 마케팅" />
+  <meta property="og:image" content="img/hero-3.webp" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ff2442'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='900'%3E红%3C/text%3E%3C/svg%3E" />
+  <link rel="preload" href="img/hero-3-sm.webp" as="image" imagesrcset="img/hero-3-sm.webp 800w, img/hero-3.webp 1600w" imagesizes="100vw" fetchpriority="high" />
+  <link rel="preload" href="fonts/pretendard-subset.woff2" as="font" type="font/woff2" crossorigin />
+</head>
+<body class="stay">
+
+  <div class="progress" id="progress"></div>
+
+  <!-- 상단 내비 -->
+  <header class="nav" id="nav">
+    <a href="./" class="nav__logo"><i>红</i><span>RED NOTE<br /><small>이미용 마케팅</small></span></a>
+    <nav class="nav__links" aria-label="섹션 바로가기">
+      <a href="#trend">트렌드</a>
+      <a href="#biz">업종별</a>
+      <a href="#how">노출 방식</a>
+      <a href="#vs">단골 vs 여행객</a>
+      <a href="#ready">준비</a>
+      <a href="#faq">FAQ</a>
+      <a href="stay.html" class="nav__stay">숙박업</a>
+      <a href="./" class="nav__stay nav__stay--back">← 메인</a>
+    </nav>
+    <a href="#apply" class="btn btn--red btn--sm">무료 매장 진단</a>
+    <button class="nav__burger" id="burger" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span></button>
+  </header>
+  <div class="mmenu" id="mmenu">
+    <a href="#trend">K-뷰티 체험 트렌드</a><a href="#biz">업종별 공략</a><a href="#how">노출 방식</a><a href="#vs">단골 vs 여행객</a>
+    <a href="#ready">손님 맞이 준비</a><a href="#step">진행 순서</a><a href="#faq">FAQ</a><a href="#apply">무료 매장 진단</a>
+    <span class="mmenu__row"><a href="./" class="mmenu__stay">← 메인</a><a href="stay.html" class="mmenu__stay">숙박업 페이지</a></span>
+  </div>
+
+  <main id="top">
+    <!-- ───────── HERO ───────── -->
+    <section class="hero shero" id="hero">
+      <div class="hero__media">
+        <img class="shero__img" src="img/hero-3.webp" srcset="img/hero-3-sm.webp 800w, img/hero-3.webp 1600w" sizes="100vw" alt="" fetchpriority="high" decoding="async" />
+      </div>
+      <div class="hero__shade shero__shade"></div>
+
+      <div class="hero__inner shero__inner">
+        <div class="shero__txt">
+          <p class="eyebrow hero__eyebrow"><span class="live"></span>미용실 · 네일 · 패디큐어 · 1인 세신샵 사장님께</p>
+          <h1 class="hero__title shero__title">
+            <span class="line"><span>한국에 오면 꼭 받고 가는</span></span>
+            <span class="line"><span><em>K-뷰티 체험</em>,</span></span>
+            <span class="line"><span>우리 샵이 될 수 있습니다</span></span>
+          </h1>
+          <p class="hero__lead">중국 여행객은 이제 쇼핑만 하지 않습니다. 한국식 헤어, 네일, 그리고 꼭 한번 해본다는 <b>세신(搓澡)</b>까지, 출국 전에 <b>샤오홍슈(小红书)</b>에서 샵을 찾아 여행 일정에 넣어 옵니다.</p>
+          <div class="hero__ctas">
+            <a class="btn btn--red" href="#apply"><span>무료 매장 진단 신청</span><i>→</i></a>
+            <a class="btn btn--ghost" href="#vs"><span>단골 vs 중국인 여행객</span></a>
+          </div>
+        </div>
+
+        <!-- 4개 업종 보드 -->
+        <div class="smap sboard" aria-label="중국인 여행객이 찾는 K-뷰티 체험 4가지">
+          <a class="sb" href="#biz-hair" style="--d:0s"><b>美发</b><span>헤어</span><small>#韩国做头发</small></a>
+          <a class="sb" href="#biz-nail" style="--d:.15s"><b>美甲</b><span>네일</span><small>#首尔美甲</small></a>
+          <a class="sb" href="#biz-pedi" style="--d:.3s"><b>美足</b><span>패디큐어</span><small>#韩式足部美甲</small></a>
+          <a class="sb sb--hot" href="#biz-scrub" style="--d:.45s"><b>搓澡</b><span>1인 세신</span><small>#韩国搓澡体验</small></a>
+          <span class="bub" style="--x:-4%;--y:-5%;--d:1s">✓ 预约成功 · 明天 14:00</span>
+          <span class="bub" style="--x:30%;--y:97%;--d:2.4s">求店名！♡ 2.1万</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── MARQUEE ───────── -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>韩国做头发</span><i>✦</i><span>首尔美甲</span><i>✦</i><span>韩国搓澡</span><i>✦</i><span>韩系发型</span><i>✦</i><span>足部护理</span><i>✦</i><span>必须体验</span><i>✦</i><span>出片</span><i>✦</i>
+        <span>韩国做头发</span><i>✦</i><span>首尔美甲</span><i>✦</i><span>韩国搓澡</span><i>✦</i><span>韩系发型</span><i>✦</i><span>足部护理</span><i>✦</i><span>必须体验</span><i>✦</i><span>出片</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ───────── FIGURES ───────── -->
+    <section class="figs">
+      <div class="wrap figs__grid">
+        <div class="fig fig--hot reveal"><strong><span>약 </span><b class="count" data-to="616">0</b><span>만 명</span></strong><p>2025년 방한 중국인</p></div>
+        <div class="fig reveal"><strong><span>약 </span><b class="count" data-to="3">0</b><span>억 명</span></strong><p>샤오홍슈 월간 활성 이용자</p></div>
+        <div class="fig reveal"><strong><span>약 </span><b class="count" data-to="70">0</b><span>%</span></strong><p>샤오홍슈 여성 이용자 비중</p></div>
+        <div class="fig reveal"><strong><b class="count" data-to="4000" data-comma="1">0</b><span>명+</span></strong><p>당사 중국인 인력 풀</p></div>
+      </div>
+      <p class="wrap src">출처: 한국관광공사 한국관광통계 및 언론 보도(2025년 수치는 잠정), 샤오홍슈 공개 발표·업계 리포트. 수치는 근사치입니다.</p>
+    </section>
+
+    <!-- ───────── 01 TREND ───────── -->
+    <section class="sec sec--soft" id="trend">
+      <div class="wrap">
+        <p class="kick reveal">01 — K-뷰티 체험 트렌드</p>
+        <h2 class="h2 words">사러 오던 여행에서, <em>받으러 오는</em> 여행으로</h2>
+        <p class="lead reveal">화장품을 사 가던 중국 여행객이 이제는 한국에서만 받을 수 있는 시술과 관리를 여행 일정에 넣습니다. 그 일정표는 샤오홍슈에서 만들어집니다.</p>
+        <div class="why">
+          <article class="tilt reveal-card" style="--i:0">
+            <span class="why__no">A</span>
+            <strong>체험형 여행</strong>
+            <h3>사진으로 남는 체험을 고릅니다</h3>
+            <p>중국 MZ 여행객은 ‘어디를 갔는지’보다 ‘무엇을 해봤는지’를 노트로 남깁니다. 시술 전후가 확실히 보이는 뷰티 체험은 그 자체로 좋은 콘텐츠입니다.</p>
+          </article>
+          <article class="tilt reveal-card" style="--i:1">
+            <span class="why__no">B</span>
+            <strong>본고장 효과</strong>
+            <h3>“한국 스타일은 한국에서”</h3>
+            <p>샤오홍슈에서 유행하는 한국식 헤어와 네일을 현지 샵에서 직접 받는 것이 여행의 목적이 됩니다. 원조에서 받았다는 사실이 곧 자랑거리입니다.</p>
+          </article>
+          <article class="tilt reveal-card" style="--i:2">
+            <span class="why__no">C</span>
+            <strong>반나절 일정</strong>
+            <h3>관광지 사이 1~2시간을 채웁니다</h3>
+            <p>명동 쇼핑 후 네일, 홍대 구경 전 헤어처럼 관광 동선 사이에 들어갑니다. 동선 가까이 있는 샵이 먼저 예약됩니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── 02 BIZ ───────── -->
+    <section class="sec" id="biz">
+      <div class="wrap">
+        <p class="kick reveal">02 — 업종별 공략</p>
+        <h2 class="h2 words">헤어·네일·패디큐어·세신, <em>보여줄 장면</em>이 다릅니다</h2>
+        <p class="lead reveal">업종마다 중국인이 검색하는 단어와 저장하고 싶어 하는 장면이 다릅니다. 그 장면을 정확히 찍어 올리는 것이 예약으로 가는 지름길입니다.</p>
+        <div class="areas">
+          <article class="area reveal-card" id="biz-hair" style="--i:0">
+            <div class="area__img"><img src="img/v-1.webp" alt="" width="480" height="854" loading="lazy" decoding="async" /><span class="area__cn">美发</span></div>
+            <div class="area__body">
+              <h3>미용실 <small>한국식 스타일</small></h3>
+              <ul class="spots"><li>레이어드 컷</li><li>볼륨 펌</li><li>염색</li><li>두피 스파</li><li>드라이·스타일링</li></ul>
+              <p><b>이런 손님이 옵니다</b>샤오홍슈에서 본 한국 연예인 스타일을 그대로 하고 싶은 20~30대 여성. 여행 첫날 머리를 하고 남은 일정 내내 사진을 찍습니다.</p>
+              <p class="area__kw">韩国做头发 · 韩系发型 · 头皮护理</p>
+            </div>
+          </article>
+          <article class="area reveal-card" id="biz-nail" style="--i:1">
+            <div class="area__img"><img src="img/v-2.webp" alt="" width="480" height="854" loading="lazy" decoding="async" /><span class="area__cn">美甲</span></div>
+            <div class="area__body">
+              <h3>네일 <small>디테일·인증샷</small></h3>
+              <ul class="spots"><li>젤 네일</li><li>시럽·자석 네일</li><li>캐릭터 아트</li><li>시즌 디자인</li><li>손 관리</li></ul>
+              <p><b>이런 손님이 옵니다</b>친구끼리 함께 받는 여행객. 손 사진은 여행 사진마다 함께 찍히기 때문에 디자인 하나가 여러 장의 인증샷이 됩니다.</p>
+              <p class="area__kw">首尔美甲 · 韩式美甲 · 明洞美甲</p>
+            </div>
+          </article>
+          <article class="area reveal-card" id="biz-pedi" style="--i:2">
+            <div class="area__img"><img src="img/v-3.webp" alt="" width="480" height="854" loading="lazy" decoding="async" /><span class="area__cn">美足</span></div>
+            <div class="area__body">
+              <h3>패디큐어 <small>걷는 여행의 휴식</small></h3>
+              <ul class="spots"><li>젤 패디</li><li>각질 케어</li><li>풋 스파</li><li>발 마사지</li><li>손발 세트</li></ul>
+              <p><b>이런 손님이 옵니다</b>하루 2만 보씩 걷는 여행 중 쉬어 가고 싶은 손님. 네일과 묶은 ‘손발 세트’로 받으면 체류 시간과 객단가가 함께 올라갑니다.</p>
+              <p class="area__kw">韩式足部美甲 · 足部护理 · 修脚</p>
+            </div>
+          </article>
+          <article class="area reveal-card" id="biz-scrub" style="--i:3">
+            <div class="area__img"><img src="img/v-10.webp" alt="" width="480" height="854" loading="lazy" decoding="async" /><span class="area__cn">搓澡</span></div>
+            <div class="area__body">
+              <h3>1인 세신샵 <small>꼭 해보는 한국 체험</small></h3>
+              <ul class="spots"><li>1인 세신</li><li>때밀이 + 마사지</li><li>오일·팩 케어</li><li>커플·친구 룸</li></ul>
+              <p><b>이런 손님이 옵니다</b>세신은 해보고 싶지만 대중목욕탕은 부담스러운 여행객. ‘혼자 쓰는 방’이라는 점이 가장 큰 예약 이유가 됩니다.</p>
+              <p class="area__kw">韩国搓澡体验 · 私人搓澡 · 搓澡攻略</p>
+            </div>
+          </article>
+        </div>
+        <p class="src">메뉴와 고객 유형은 업종별 대표 예시입니다. 실제 진행 시 매장 메뉴와 위치에 맞춰 다시 설계합니다.</p>
+      </div>
+    </section>
+
+    <!-- ───────── 03 HOW ───────── -->
+    <section class="sec sec--soft" id="how">
+      <div class="wrap how">
+        <div>
+          <p class="kick reveal">03 — 노출 방식</p>
+          <h2 class="h2 words">관광 코스 속 <em>‘필수 체험’</em>으로 소개합니다</h2>
+          <p class="lead reveal">중국인 인플루언서가 직접 시술을 받고, 그날의 여행 코스와 함께 올립니다. 광고가 아니라 ‘나도 받고 싶은 하루’로 보이게 만드는 것이 핵심입니다.</p>
+          <ol class="flow">
+            <li style="--i:0"><span>1</span><div><h3>시술 전후를 보여줍니다</h3><p>머리, 손톱, 피부가 달라지는 순간을 짧은 영상과 사진으로 담습니다. 전후 차이가 가장 강력한 후기입니다.</p></div></li>
+            <li style="--i:1"><span>2</span><div><h3>여행 동선 속에 넣습니다</h3><p>“명동 쇼핑하고 5분 거리”, “홍대 가기 전 2시간”처럼 일정 안에 샵이 들어가는 방법을 알려줍니다.</p></div></li>
+            <li style="--i:2"><span>3</span><div><h3>가격과 메뉴를 분명히</h3><p>중국어 메뉴와 가격, 소요 시간, 결제 방법을 함께 적어 ‘가도 될까’ 하는 불안을 없앱니다.</p></div></li>
+            <li style="--i:3"><span>4</span><div><h3>예약으로 이어집니다</h3><p>댓글의 ‘가게 이름 알려주세요’에 샵 정보와 예약 방법을 안내해 문의를 바로 예약으로 연결합니다.</p></div></li>
+          </ol>
+        </div>
+
+        <figure class="note reveal">
+          <div class="phone">
+            <div class="phone__notch"></div>
+            <img class="phone__img" src="img/v-2.webp" alt="" width="480" height="854" loading="lazy" decoding="async" />
+            <div class="phone__ui">
+              <div class="phone__top"><span>关注</span><b>发现</b><span>附近</span></div>
+              <div class="phone__side"><span>♡<small>2.1万</small></span><span>☆<small>1.3万</small></span><span>💬<small>924</small></span></div>
+              <div class="phone__cap"><b>@糖糖在首尔</b><p>首尔一人搓澡｜第一次搓澡也不尴尬</p></div>
+            </div>
+            <div class="phone__float" aria-hidden="true"><i>❤</i><i>❤</i><i>⭐</i><i>❤</i><i>❤</i></div>
+          </div>
+          <figcaption class="note__txt">
+            <p class="cn">不用去大澡堂，一个人的独立房间 🛁 阿姨手法超专业，搓完皮肤滑到发光！离明洞地铁站只要5分钟～</p>
+            <p class="kr">대중목욕탕 안 가도 되는 혼자 쓰는 방. 관리사님 손길이 정말 전문적이고, 끝나고 나니 피부가 반들반들! 명동역에서 5분이에요.</p>
+            <div class="note__cmt"><p class="cn">求店名！来韩国必须体验一次 🙏</p><p class="kr">가게 이름 알려주세요! 한국 오면 꼭 한번 해봐야죠</p></div>
+          </figcaption>
+        </figure>
+      </div>
+      <p class="wrap src">이해를 돕기 위해 구성한 예시 노트이며, 계정명과 수치는 예시입니다.</p>
+    </section>
+
+    <!-- ───────── 04 VS ───────── -->
+    <section class="sec risk" id="vs">
+      <div class="wrap">
+        <p class="kick kick--hot reveal">04 — 선택의 문제</p>
+        <p class="scrub">동네 단골만 기다릴 것인가, 한국에서 ‘꼭 받고 가야 할 체험’을 찾는 중국 손님을 맞이할 것인가?</p>
+        <div class="vs">
+          <div class="vs__col vs__col--a">
+            <p class="vs__tag">지금처럼</p>
+            <h3>동네 단골만</h3>
+            <ul>
+              <li><b>예약 시간</b>퇴근 후와 주말에 몰리고, 평일 낮은 비기 쉽습니다</li>
+              <li><b>경쟁</b>같은 상권 샵들이 같은 지도·예약 앱에서 할인으로 경쟁합니다</li>
+              <li><b>객단가</b>익숙한 손님일수록 기본 메뉴만 받는 경우가 많습니다</li>
+              <li><b>신규 유입</b>동네 인구 안에서 손님을 나눠 갖습니다</li>
+              <li><b>확산</b>만족해도 후기가 동네 밖으로 잘 퍼지지 않습니다</li>
+            </ul>
+          </div>
+          <div class="vs__mid" aria-hidden="true"><span>VS</span></div>
+          <div class="vs__col vs__col--b">
+            <p class="vs__tag">이제부터</p>
+            <h3>중국인 여행객까지</h3>
+            <ul>
+              <li><b>예약 시간</b>여행객은 평일 낮에도 움직여 빈 시간대를 채웁니다</li>
+              <li><b>경쟁</b>샤오홍슈에 중국어 후기를 쌓은 샵이 아직 많지 않습니다</li>
+              <li><b>객단가</b>여행 중 한 번의 체험이라 세트·추가 옵션을 고르기 쉽습니다</li>
+              <li><b>신규 유입</b>매년 늘어나는 방한 중국인이 새 손님이 됩니다</li>
+              <li><b>확산</b>시술 사진이 그대로 노트가 되어 다음 손님을 데려옵니다</li>
+            </ul>
+          </div>
+        </div>
+        <p class="vs__note reveal">단골을 버리자는 이야기가 아닙니다. <b>단골이 없는 평일 낮을 중국 여행객으로</b> 채우는 것입니다.</p>
+      </div>
+    </section>
+
+    <!-- ───────── 05 READY ───────── -->
+    <section class="sec" id="ready">
+      <div class="wrap">
+        <p class="kick reveal">05 — 손님 맞이 준비</p>
+        <h2 class="h2 words">중국어를 몰라도 <em>준비는 4가지면</em> 충분합니다</h2>
+        <p class="lead reveal">외국인 손님이 처음이어도 괜찮습니다. 아래 준비물은 진행 과정에서 함께 만들어 드립니다.</p>
+        <div class="ready">
+          <article class="reveal-card" style="--i:0"><i>01</i><h3>중국어 메뉴·가격표</h3><p>메뉴, 가격, 소요 시간을 중국어로 정리해 노트와 매장에서 같은 내용을 보여줍니다.</p></article>
+          <article class="reveal-card" style="--i:1"><i>02</i><h3>예약 안내</h3><p>어디서 어떻게 예약하는지 한 장으로 정리해 댓글과 프로필에서 안내합니다.</p></article>
+          <article class="reveal-card" style="--i:2"><i>03</i><h3>상담 안내문</h3><p>원하는 스타일, 알레르기, 주의사항을 그림과 중국어로 묻는 안내문으로 소통 부담을 줄입니다.</p></article>
+          <article class="reveal-card" style="--i:3"><i>04</i><h3>결제 수단 확인</h3><p>중국 여행객이 주로 쓰는 간편결제가 매장 단말기에서 되는지 확인하고 안내합니다.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── 06 STEP ───────── -->
+    <section class="sec sec--soft" id="step">
+      <div class="wrap">
+        <p class="kick reveal">06 — 진행 순서</p>
+        <h2 class="h2 words">매장 진단부터 <em>예약 연결</em>까지</h2>
+        <ol class="apsteps">
+          <li class="reveal-card" style="--i:0"><span>1</span><h3>매장·메뉴 진단</h3><p>대표 메뉴와 매장 강점, 샤오홍슈에서 경쟁 샵이 어떻게 보이는지 조사합니다.</p></li>
+          <li class="reveal-card" style="--i:1"><span>2</span><h3>체험 코스 설계</h3><p>주변 관광지와 묶은 반나절 코스, 중국인이 검색하는 키워드를 정합니다.</p></li>
+          <li class="reveal-card" style="--i:2"><span>3</span><h3>시술 체험 촬영</h3><p>중국인 인플루언서가 직접 시술을 받으며 전후 모습과 매장 분위기를 촬영합니다.</p></li>
+          <li class="reveal-card" style="--i:3"><span>4</span><h3>노트 업로드</h3><p>여러 계정에 체험 노트를 올리고 댓글 문의에 샵 정보와 예약 방법을 안내합니다.</p></li>
+          <li class="reveal-card last" style="--i:4"><span>5</span><h3>월간 리포트</h3><p>조회·저장·문의 데이터를 보고 다음 달 밀어줄 메뉴와 코스를 다시 고릅니다.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ───────── 07 FAQ ───────── -->
+    <section class="sec" id="faq">
+      <div class="wrap faq">
+        <div><p class="kick reveal">07 — 자주 묻는 질문</p><h2 class="h2 words">원장님들이 <em>많이 물어보십니다</em></h2></div>
+        <div>
+          <details class="qa reveal"><summary>중국어를 못하는데 시술 상담이 될까요?<i></i></summary><div class="qa__a"><p>원하는 스타일과 주의사항을 그림과 중국어로 고르는 상담 안내문을 만들어 드립니다. 손님 대부분은 샤오홍슈에서 본 사진을 들고 오기 때문에, 사진과 안내문만으로도 충분히 소통할 수 있습니다.</p></div></details>
+          <details class="qa reveal"><summary>1인 샵이라 손님을 많이 받기 어려운데 괜찮을까요?<i></i></summary><div class="qa__a"><p>오히려 잘 맞습니다. 비는 시간대에만 예약을 받도록 안내하면 단골 예약과 겹치지 않고, 1인 세신샵처럼 ‘혼자 쓰는 공간’ 자체가 예약 이유가 되는 경우도 많습니다.</p></div></details>
+          <details class="qa reveal"><summary>가격을 노트에 공개해야 하나요?<i></i></summary><div class="qa__a"><p>권장합니다. 외국인 여행객은 ‘가서 얼마가 나올지 모르는 곳’을 피합니다. 대표 메뉴 가격을 분명히 보여주면 문의가 예약으로 이어지는 비율이 높아집니다.</p></div></details>
+          <details class="qa reveal"><summary>시술 사진이나 영상에 손님 얼굴이 나와도 되나요?<i></i></summary><div class="qa__a"><p>촬영은 계약한 인플루언서 본인이 받는 시술로 진행하므로 일반 손님이 노출되지 않습니다. 매장 내부 촬영 범위도 미리 정해 다른 손님과 직원의 얼굴이 나오지 않게 합니다.</p></div></details>
+          <details class="qa reveal"><summary>효과는 언제부터 보이나요?<i></i></summary><div class="qa__a"><p>첫 달 안에 인플루언서 시술 촬영과 노트 업로드가 진행됩니다. 노트는 검색에 쌓이며 효과가 커지기 때문에, 최소 3개월 단위로 진행하며 월간 리포트로 문의·예약 흐름을 확인하시길 권합니다.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── END ───────── -->
+    <section class="end" id="apply">
+      <img class="end__img" src="img/hero-2.webp" srcset="img/hero-2-sm.webp 800w, img/hero-2.webp 1600w" sizes="100vw" alt="" loading="lazy" decoding="async" aria-hidden="true" />
+      <div class="end__shade"></div>
+      <div class="wrap end__inner">
+        <p class="eyebrow"><span class="live"></span>지금 이 순간에도 중국 여행객은 샵을 찾는 중</p>
+        <h2 class="end__title words">비어 있는 의자를 <em>중국 손님</em>으로 채우세요</h2>
+        <p class="lead">무료 매장 진단에서 우리 샵 주변 관광 동선, 샤오홍슈 속 경쟁 샵 노출 현황, 먼저 밀어줄 메뉴를 함께 확인해 드립니다. 진단 비용이나 계약 의무는 없습니다.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--white" id="contactBtn" href="./#apply"><span>무료 매장 진단 신청</span><i>→</i></a>
+          <a class="btn btn--ghost" href="./#package"><span>패키지 보기</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__in">
+      <span><b>RED NOTE</b> · 이미용 샤오홍슈(小红书) 마케팅 · 2026</span>
+      <span>시장 수치는 공개 자료·언론 보도 기준 근사치이며, 노트 화면과 고객 유형은 예시입니다.</span>
+      <span>배경 이미지: <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a> (Pexels License)</span>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/stay.js"></script>
+</body>
+</html>

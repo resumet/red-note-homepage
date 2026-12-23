@@ -431,13 +431,17 @@ em { font-style: normal; }
 .nav__links a.nav__stay { opacity: 1; background: var(--red); color: #fff; margin-left: 6px; }
 .nav__links a.nav__stay:hover { background: #fff; color: var(--red-d); }
 .nav__links a.nav__stay--back { background: rgba(255, 255, 255, .14); }
+.mmenu__row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.mmenu__row a.mmenu__stay { margin-top: 0; }
 .mmenu a.mmenu__stay { margin-top: 18px; align-self: flex-start; background: #fff; color: var(--red-d); font-size: clamp(18px, 5vw, 24px); padding: 10px 22px; border-radius: 999px; }
 
 /* ───────── 반응형 ───────── */
-@media (max-width: 1100px) {
+@media (max-width: 1240px) {
   .nav__links { display: none; }
   .nav > .btn { margin-left: auto; }
   .nav__burger { display: block; }
+}
+@media (max-width: 1100px) {
   .floaters { opacity: .55; width: 46vw; }
   .kpi { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .apsteps { grid-template-columns: repeat(3, minmax(0, 1fr)); }

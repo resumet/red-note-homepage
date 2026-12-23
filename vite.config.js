@@ -10,6 +10,7 @@ export default defineConfig({
       input: {
         main: resolve(import.meta.dirname, 'index.html'),
         stay: resolve(import.meta.dirname, 'stay.html'),
+        beauty: resolve(import.meta.dirname, 'beauty.html'),
       },
     },
   },
